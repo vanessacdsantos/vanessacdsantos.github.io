@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vanessa Carvalho dos Santos</title>
+<meta name="claude:search" content="Personal academic website of an applied microeconomist working on impact evaluation, international trade and development finance. Visitors read a short bio, the job market paper abstract, publications, work in progress and policy experience, and download the CV. Styled like an economist's homepage: one column, serif headings, white page with a deep teal accent.">
+<meta name="description" content="Vanessa Carvalho dos Santos — applied microeconomist (PhD, University of Brasília). Impact evaluation, international trade and development finance. Senior Counselor at the Inter-American Development Bank.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6eaeb);--mute:light-dark(#50585e,#9aa6aa);
+--rule:light-dark(#dfe3e5,#263236);--tint:light-dark(#eef5f5,#122126);--acc:light-dark(#0b5d63,#5fb7bd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:2px}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05}
+h2{font-size:clamp(26px,3.4vw,32px);margin-bottom:24px}
+h3{font-size:19px;line-height:1.3}
+p{margin:0 0 12px}
+.wrap{max-width:860px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+header.top .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;min-height:58px;padding-block:8px}
+header.top .nm{font-family:"Libre Caslon Text",Georgia,serif;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav a{color:var(--mute);text-decoration:none;padding:8px 0}
+nav a:hover{color:var(--acc)}
+.hero{background:var(--tint);border-bottom:1px solid var(--rule)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:40px;align-items:center;padding-block:clamp(36px,6vw,72px)}
+.hero img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:4px;display:block}
+.role{font-size:17px;color:var(--mute);margin:14px 0 20px}
+.bio{font-size:17px;max-width:62ch}
+.fields{font-size:15px;color:var(--mute);margin-top:16px}
+.fields b{color:var(--ink);font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+.btn:hover{border-color:var(--acc);color:var(--acc)}
+.btn.main{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0d1416)}
+.btn.main:hover{color:light-dark(#fff,#0d1416);opacity:.9}
+section{padding-block:clamp(40px,6vw,64px);border-bottom:1px solid var(--rule)}
+.jmp{border-left:3px solid var(--acc);padding:4px 0 4px 22px;margin-bottom:8px}
+.tag{font-size:14px;font-weight:600;color:var(--acc);margin-bottom:8px}
+.au{color:var(--mute);font-size:15px;margin:6px 0 12px}
+.abs{font-size:16px}
+.meta{font-size:14px;color:var(--mute)}
+.pl{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:500;margin-top:6px}
+h4{font-family:Inter,sans-serif;font-size:14px;font-weight:600;color:var(--mute);margin:40px 0 12px}
+ul.pubs{list-style:none;margin:0;padding:0}
+ul.pubs li{padding:16px 0;border-top:1px solid var(--rule)}
+ul.pubs li:first-child{border-top:0;padding-top:0}
+ul.pubs .t{font-family:"Libre Caslon Text",Georgia,serif;font-size:17.5px;line-height:1.35}
+details{margin-top:8px}
+summary{cursor:pointer;color:var(--acc);font-size:15px;font-weight:500;min-height:32px}
+details p{font-size:15.5px;margin-top:8px}
+.tl{display:grid;gap:0}
+.tl .r{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--rule)}
+.tl .r:first-child{border-top:0;padding-top:0}
+.tl .y{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:3px}
+.tl h3{font-size:18px}
+.tl .p{color:var(--mute);font-size:15px;margin:4px 0 8px}
+.tl ul{margin:0;padding-left:18px;font-size:15.5px}
+.tl li{margin:4px 0}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.edu div{border-top:2px solid var(--acc);padding-top:12px}
+.edu .d{font-weight:600}
+.edu .s{color:var(--mute);font-size:14.5px}
+footer{padding-block:40px;font-size:14px;color:var(--mute)}
+@media(max-width:720px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr);gap:24px}
+ .hero img{max-width:180px;order:-1}
+ header.top{position:static}
+ header.top .wrap{gap:4px 16px}
+ nav{gap:4px 16px;font-size:14.5px}
+ .tl .r{grid-template-columns:minmax(0,1fr);gap:4px}
+ .edu{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+ <a class="nm" href="#top">Vanessa Carvalho dos Santos</a>
+ <nav aria-label="Sections">
+  <a href="#research">Research</a>
+  <a href="#policy">Policy experience</a>
+  <a href="#education">Education</a>
+  <a href="cv.pdf">CV</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+ <div>
+  <h1>Vanessa Carvalho dos Santos</h1>
+  <p class="role">Senior Counselor, Office of the Executive Director for Brazil and Suriname, Inter-American Development Bank &middot; PhD in Economics, University of Brasília</p>
+  <div class="bio">
+   <p>Vanessa Carvalho dos Santos is an applied microeconomist working at the intersection of research and policy. Her research evaluates public policies using difference-in-differences, event studies, instrumental variables and regression discontinuity designs on large administrative microdata, with a focus on trade facilitation, export promotion and the effectiveness of development finance.</p>
+   <p>She has twelve years of experience in Brazil's federal government and at the Inter-American Development Bank, where she advises on Board decisions on lending, country strategies and policy frameworks. Previously, she was Deputy Vice Minister for International Affairs and Development at Brazil's Ministry of Planning and Budget, the first woman to hold the post.</p>
+  </div>
+  <p class="fields"><b>Fields:</b> impact evaluation of public policy &middot; international trade &middot; development finance and governance &middot; gender and inclusion &middot; firms and employment</p>
+  <div class="links">
+   <a class="btn main" href="jmp.pdf">Job market paper (PDF)</a>
+   <a class="btn" href="cv.pdf">CV (PDF)</a>
+   <a class="btn" href="https://www.linkedin.com/in/vanessacdsantos/">LinkedIn</a>
+   <a class="btn" href="https://orcid.org/0009-0008-8086-6926">ORCID</a>
+   <a class="btn" href="https://scholar.google.com/citations?user=STUu70oAAAAJ">Google Scholar</a>
+  </div>
+ </div>
+ <img src="photo.jpg" alt="Portrait of Vanessa Carvalho dos Santos" width="560" height="699">
+</div></div>
+
+<section id="research"><div class="wrap">
+ <h2>Research</h2>
+
+ <div class="jmp">
+  <div class="tag">Job market paper</div>
+  <h3>The Impact of Trade Facilitation Policies on Firms' Export Performance: Evidence from Brazil's Single Window</h3>
+  <p class="au">with Andrea Felippe Cabello (University of Brasília) and Rodrigo Schneider (Skidmore College)</p>
+  <p class="abs">This paper analyzes the impact of Brazil's Portal Único (Single Window for Foreign Trade) program on the performance of exporting firms. The program follows the single window approach recommended by the World Trade Organization to reduce red tape in the export process. We build a new administrative microdata set covering more than 20,000 exporting firms from 2017 to 2019. The staggered phase-out of the legacy export system in 2018, which forced firms to migrate to the new platform at different moments, provides the identification strategy. Using an event-study design with variation in treatment timing and the heterogeneity-robust estimator of Sun and Abraham (2021), we find a small decline in exports in the month of adoption, followed by gains that reach 20.7% in export volume by the tenth month of use. Effects differ by firm size, economic sector and transport mode.</p>
+  <div class="pl"><a href="jmp.pdf">Paper (PDF)</a><a href="https://www.anpec.org.br/encontro/2025/submissao/files_I/i7-e2c39771b2252b8263f4a36b01d0e8f5.pdf">Earlier version, ANPEC 2025 (in Portuguese)</a></div>
+  <p class="meta" style="margin-top:8px">Presented at the 53rd Brazilian National Meeting of Economics (ANPEC), São Paulo, December 2025.</p>
+ </div>
+
+ <h4>Publications</h4>
+ <ul class="pubs">
+  <li>
+   <div class="t">Training in External Financing: Experiences of Women Leaders in the Executive Branch and Proposals for Affirmative Action</div>
+   <div class="au">with Renata Vargas Amaral, Nanahira de Rabelo e Sant'Anna, Raphael Silveira Amaro and Viviane Vecchi Mendes Muller</div>
+   <div class="meta"><i>Revista do Serviço Público</i> (Civil Service Review), 76 (special issue C): 167–205, 2026. In Portuguese.</div>
+   <div class="pl"><a href="https://repositorio.enap.gov.br/server/api/core/bitstreams/93e49082-fc04-4328-ac2e-6022ab1bd1d1/content">Paper (PDF)</a><a href="https://doi.org/10.21874/rsp.v76ic.11057">DOI</a></div>
+   <details><summary>Abstract</summary><p>Using data on all external financing requests deliberated by Brazil's External Financing Commission (Cofiex) between January 2023 and June 2024, the paper documents that requests with a gender component and requests led by women are rare, and that none combined the two. It then reports on a pilot training program in external financing with a gender perspective for women governors, mayors and state and municipal secretaries, explores participants' perceptions of the challenges they face, and offers input for public policies that promote women's equal participation in decisions on external financing.</p></details>
+  </li>
+  <li>
+   <div class="t">Impact Evaluation of Financing Policy by Multilateral Development Banks on the Social Development Agenda</div>
+   <div class="meta"><i>Planejamento e Políticas Públicas</i> (IPEA), accepted.</div>
+  </li>
+ </ul>
+
+ <h4>Work in progress</h4>
+ <ul class="pubs">
+  <li>
+   <div class="t">The Effect of Export Promotion Policies on Firms' Export Performance: The Case of Brazil's Duty Drawback Scheme</div>
+   <div class="au">with Andrea Felippe Cabello and Rodrigo Schneider</div>
+   <details><summary>Abstract</summary><p>This study investigates the impact of Brazil's duty drawback scheme, which suspends taxes on inputs used in the production of exported goods, on the export performance of industrial firms from 2017 to 2019. Using an administrative database that identifies operations supported by the program, firm-level effects are estimated with a difference-in-differences model robust to heterogeneous treatment effects. In the dissertation version, the scheme increased exports by 47.6% in 2018 and raised the number of exported products and destination countries by 8.2% and 10.4%, with gains persisting for continuous users.</p></details>
+  </li>
+ </ul>
+
+ <h4>Dissertations</h4>
+ <ul class="pubs">
+  <li>
+   <div class="t">Essays on the Evaluation of Public Policy and International Trade</div>
+   <div class="meta">PhD dissertation, University of Brasília, 2021. In Portuguese.</div>
+   <div class="pl"><a href="https://repositorio.unb.br/handle/10482/42453">UnB repository</a></div>
+  </li>
+  <li>
+   <div class="t">Determinants of Access to Higher Education and Assessment of Student Performance at University: The University of Brasília's Serial Evaluation Program (PAS)</div>
+   <div class="meta">Master's dissertation, University of Brasília, 2013. Advisor: Maria Eduarda Tannuri-Pianto. In Portuguese.</div>
+   <div class="pl"><a href="https://repositorio.unb.br/handle/10482/14600">UnB repository</a></div>
+  </li>
+ </ul>
+
+ <h4>Other writing</h4>
+ <ul class="pubs">
+  <li><div class="meta" style="font-size:15.5px;color:var(--ink)">Contributing author, <i>Brazil Competitiveness and Inclusive Growth Lab Report</i>, World Economic Forum and Ministry of Development, Industry and Foreign Trade, 2018.</div></li>
+  <li><div class="meta" style="font-size:15.5px;color:var(--ink)">Editor and co-author, <i>Blog Economia de Serviços</i>, on services trade, digital trade and regulation, since 2016.</div></li>
+ </ul>
+</div></section>
+
+<section id="policy"><div class="wrap">
+ <h2>Policy experience</h2>
+ <div class="tl">
+  <div class="r"><div class="y">2024–present</div><div>
+   <h3>Inter-American Development Bank, Washington, DC</h3>
+   <p class="p">Senior Counselor; Alternate Executive Director (ad interim), Office of the Executive Director for Brazil and Suriname</p>
+   <ul>
+    <li>Analyzes investment project data across Latin America and the Caribbean to assess loan proposals, country strategies and policy frameworks before Board decisions.</li>
+    <li>Prepared the constituency's position on the IDB Thematic Framework on Social Protection and Labor Markets, reviewing evidence on cash transfers and labor market programs.</li>
+    <li>Reviews the work program and evaluations of the Office of Evaluation and Oversight (OVE) ahead of Board discussion.</li>
+    <li>Co-Chair of the Board Working Group on Gender, Diversity, Equity and Inclusion (2026–2027); led the Board's Women's Network in 2025.</li>
+   </ul>
+  </div></div>
+  <div class="r"><div class="y">2023–2024</div><div>
+   <h3>Ministry of Planning and Budget (SEAID), Brasília</h3>
+   <p class="p">Deputy Vice Minister for International Affairs and Development; Undersecretary for External Financing</p>
+   <ul>
+    <li>Oversaw Brazil's portfolio with more than ten multilateral and bilateral lenders, over US$ 40 billion in active and pipeline operations.</li>
+    <li>Redesigned the governance of Cofiex, the committee that selects projects for sovereign external borrowing, giving greater weight to poverty reduction and climate change.</li>
+    <li>Launched the first international training course on external financing for women mayors and governors, and raised a US$ 200,000 technical cooperation grant for gender and inclusion.</li>
+    <li>First woman to hold either post since the ministry was created in 1968.</li>
+   </ul>
+  </div></div>
+  <div class="r"><div class="y">2021–2023</div><div>
+   <h3>Foreign Trade Chamber (Camex), Brasília</h3>
+   <p class="p">Non-Tariff Measures Coordinator; Senior Advisor to the Executive Secretary</p>
+   <ul>
+    <li>Led the interagency mapping and classification of non-tariff measures affecting Brazilian trade.</li>
+    <li>Coordinated a 20% cut in the Mercosur Common External Tariff covering 87% of tariff lines.</li>
+   </ul>
+  </div></div>
+  <div class="r"><div class="y">2013–2018</div><div>
+   <h3>Ministries of Development, Industry and Trade (MDIC) and of Planning, Brasília</h3>
+   <p class="p">Strategic Information and Studies Coordinator; Advisor to the Secretary of International Affairs; Deputy Investment Coordinator</p>
+   <ul>
+    <li>Designed the monitoring and evaluation system for MDIC's industrial and trade programs.</li>
+    <li>Provided economic analysis for negotiating positions on services, digital trade and OECD accession, and for Mercosur negotiations with the EU, EFTA and Korea.</li>
+   </ul>
+  </div></div>
+ </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+ <h2>Education</h2>
+ <div class="edu">
+  <div><div class="d">PhD in Economics</div><div class="s">University of Brasília, 2021</div></div>
+  <div><div class="d">MPhil in Economics</div><div class="s">University of Brasília, 2013</div></div>
+  <div><div class="d">BA in Economics</div><div class="s">University of Brasília, 2009</div></div>
+ </div>
+ <p class="meta" style="margin-top:20px">Additional training: J-PAL, Experimental Evaluation of Social Programs (2012). Taught microeconomics, macroeconomics and trade theory at the University of Brasília (2013–2014). Languages: Portuguese, English, Spanish.</p>
+</div></section>
+
+<section id="contact" style="border-bottom:0"><div class="wrap">
+ <h2>Contact</h2>
+ <p>Email: <a href="mailto:santos.vcarvalho@gmail.com">santos.vcarvalho@gmail.com</a></p>
+ <p>Washington, DC</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <p>The views expressed on this website are the author's own and do not necessarily reflect those of the Inter-American Development Bank, its Board of Executive Directors or the countries they represent.</p>
+</div></footer>
+
+</body>
+</html>
